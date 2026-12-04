@@ -47,7 +47,7 @@
     "start": "tsx scripts/start.ts"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.6.11",
     "concurrently": "^10.0.7",
     "tsx": "^4.23.15",
     "typescript": "^5.9.0"
